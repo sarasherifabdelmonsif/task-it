@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AddCourse</title>
+    <link rel="stylesheet" href="./css/index.css">
+    <link href="./header.html">
+    <link href="./contactus.html">
+    <link href="./mycourses.html">
+</head>
+
+<body>
+
+</body>
+<section2>
+    <nav>
+        <div class="container">
+            <div class="logo"><img src="c:\Users\XPRISTO\OneDrive\Desktop\images2\NewLogo - Copy (2).jfif" alt="">
+            </div>
+            <div class="links">
+                <ul>
+                    <li><a href="./header.html">Home</a></li>
+                    <li><a href="./mycourses.html">My Courses</a></li>
+                    <li><a href="./addcourse.html">Add Course</a></li>
+                    <li><a href="./contactus.html">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <h3>Add Course</h3>
+    <form method="get">
+        <label for="Course">Course:</label>
+        <select name="Course" id="Course" required>
+            <option value="DM">DM</option>
+            <option value="OR">OR</option>
+            <option value="IT">IT</option>
+            <option value="Electronics">Electronics</option>
+            <option value="Data Base">Data Base</option>
+        </select>
+        <br>
+        <label for="Instructor">Instrucror:</label>
+        <select name="Instructor" id="Instructor">
+            <option value="Abdelrahman Mohamed">Abdelrahman Mohamed</option>
+            <option value="Youssef Sherif">Youssef Sherif</option>
+            <option value="Sarah Khaled">Sarah Khaled</option>
+            <option value="Hanan Mohamed">Hanan Mohamed</option>
+            <option value="Ali Ahmed">Ali Ahmed</option>
+        </select>
+        <br>
+        <label for="Credit Hours">Credit Hours:</label>
+        <select name="Credit Hours" id="CreditHours" required>
+            <option value disabled selected>1h</option>
+            <option value="2">2h</option>
+            <option value="3">3h</option>
+            <option value="4">4h</option>
+        </select>
+        <br>
+        <label for="Notes">Notes:</label>
+        <textarea name="Notes" id="Notes"></textarea>
+        <button>Add</button>
+    </form>
+    </section>
+    <br><br><br>
+    <footer>©2026 Sarah Sherif</footer>
+
+</html>
